@@ -7,7 +7,10 @@ Level Creator, gameplay runtime (movers, lifts, keys, triggers, hazards, the `IG
 
 **Stands (2026-11-16):** Phase 6 is the baseline (398 pieces). Phase 7 (anchor levels) was rolled back on 2026-10-22 for
 z-fighting and missing faces; that led to the Dungeon Builder API work and KitFactory. Unity project cleaned by Bill on
-2026-11-16; the root still holds 14 `_backup*` folders.
+2026-11-16. Root residue deleted on 2026-11-16 (all `_backup*` folders, generated batches, work, export,
+Reports, loose Unity logs); `generated/examples` and `docs/local-evidence` kept. Two check scripts moved from `work/` to
+`tools/`, not yet committed. The Production Artist's Guide and Production Art Requirements are saved outside the
+project by Bill, to come back after the merge with updates.
 
-**Next:** cleanup plan step 2 (delete residue more than two phases old, merge the two repos), then step 3 (its gameplay
+**Next:** merge the two repos into one `GreaseBlocks` repo (Claude brings a short plan for Bill first), then step 3 (its gameplay
 runtime moves to `GreaseBlocksCore`).
