@@ -8,5 +8,9 @@ UI, saves, Mirror multiplayer. Integrates with Grease Blocks through `IGBActor`.
 Open: device gates (gamepad, Debian, Steam Deck, Linux/Vulkan, internet). The `__Game` folder (enemies, the game's
 player prefab) is the start of the game, not the framework.
 
+**Cleanup (2026-12-06):** old builds deleted (kept `Windows_M11`, `Windows_M10_IconSquares_Final`, `Windows_M9`,
+`Linux_M9`, `Packages`), plus `Reports/`, `TestResults/` and stray logs. `AGENTS.md` updated (Studio pointer, agents
+delete their own residue, two-milestone build rule) and a one-line `CLAUDE.md` added; Bill commits those.
+
 **Next:** cleanup plan step 4: reference `GreaseBlocksCore` instead of vendoring the gameplay files. Decide where
 `__Game` lives.
