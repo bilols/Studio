@@ -12,5 +12,8 @@ Reports, loose Unity logs); `generated/examples` and `docs/local-evidence` kept.
 `tools/`, not yet committed. The Production Artist's Guide and Production Art Requirements are saved outside the
 project by Bill, to come back after the merge with updates.
 
-**Next:** merge the two repos into one `GreaseBlocks` repo (Claude brings a short plan for Bill first), then step 3 (its gameplay
+Repos merged locally on 2026-12-05: `C:\Dev\Grease Blocks` is one repo (origin `bilols/GreaseBlocks`), both histories kept,
+nothing moved on disk. The old inner git data is parked in `_old_unity_git` until Bill pushes.
+
+**Next:** Bill pushes and archives `GreaseBlocksDocs` on GitHub; then delete `_old_unity_git`, then step 3 (its gameplay
 runtime moves to `GreaseBlocksCore`).
