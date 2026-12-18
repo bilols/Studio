@@ -7,5 +7,9 @@ Grease Blocks.
 
 **Stands (2026-11-16):** ongoing (more props, first-run issues). KitFactory grew out of it.
 
-**Next:** a fresh chat folder of its own; rename to `C:\Dev\DungeonBuilder` and `bilols/DungeonBuilder`; later, rebuild
+**Cleanup (2026-12-18):** has its own Claude project (DungeonBuilder), with project instructions and a handoff note
+(`docs/sessions/2026-11-16_dungeon_builder_handoff_notes.md`). Residue cleanup and its `AGENTS.md` done from that
+project and pushed.
+
+**Next:** rename to `C:\Dev\DungeonBuilder` and `bilols/DungeonBuilder`; later, rebuild
 it on the factory and shared packages.
