@@ -14,6 +14,9 @@ Monolith reference study material (Quake Brutalist Jam and Brutalist Volumes sou
 output and QA logs. Kit exports kept. Rules moved to `AGENTS.md` with the cleanup rule; `CLAUDE.md` loads it.
 Three commits to push (Bill).
 
+**Core (2026-12-19):** Monolith's doors, gates, keycards and exit use `com.greaseblocks.gameplay`; KitCore's duplicates
+are deleted. Report: `docs/sessions/2026-12-19_core_stage3_report.md`. Bill plays a Monolith level.
+
 **Next:** cleanup plan step 5: move Monolith's doors, keys and exit onto `GreaseBlocksCore` and remove KitCore's
 duplicates. Then the level build core (collision modes, `-colonly`, lightmap UVs, staged builds).
 

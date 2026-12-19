@@ -36,7 +36,10 @@ Nothing about how doors, lifts and keys behave changes: this moves code and conn
    and after). A fresh `Builds/Windows_M11` was made; Bill played the Pump Station and the LAN yard with no errors.* Its kit sync stops copying the gameplay scripts and the project uses the package instead.
    Same tests before and after. FPS Reforge's own rule is that Bill commits there. Stop: Bill plays the Pump Station and
    the multiplayer yard.
-3. **KitFactory uses it.** Monolith's doors, gates, keycards and exit become Grease Blocks components, and KitCore's
+3. **KitFactory uses it.** *Done 2026-12-19 (KitFactory `96901fd`, GreaseBlocksCore `73e2a0e`, package 1.1.0;
+   Play Mode 15/15, generator 590/590, surface check unchanged). Report: KitFactory
+   `docs/sessions/2026-12-19_core_stage3_report.md`. Waiting on Bill's play check, and his OK on a GBDoor fix: a
+   player who warps out of a door's trigger leaves it open.* Monolith's doors, gates, keycards and exit become Grease Blocks components, and KitCore's
    duplicates (`KitDoor`, `KitKeyring`, `KitPickup`, `KitExit`, `KitActor` and the rest) are deleted. Tests ported, the
    generator test and surface check rerun. Stop: Bill plays a Monolith level.
 4. **Release notes:** which package version each product needs, and how a product ships its copy.
