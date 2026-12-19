@@ -5,13 +5,16 @@ could also have from another product.
 
 | Product | Unity | GreaseBlocksCore gameplay | Level build core |
 |---|---|---|---|
-| Grease Blocks (classic) | 6000.3 | 1.0.0 (local path, since 2026-12-19) | (planned) |
-| FPS Reforge | 6000.3 | 1.0.0 (local path, since 2026-12-19) | n/a |
-| Monolith (KitFactory) | 6000.3.21f1 | 1.1.0 (local path, since 2026-12-19) | (planned) |
+| Grease Blocks (classic) | 6000.3 | 1.2.0 (local path) | (planned) |
+| FPS Reforge | 6000.3 | 1.2.0 (local path; its kit says 1.0.0 minimum) | n/a |
+| Monolith (KitFactory) | 6000.3.21f1 | 1.2.0 (local path; KitCore needs 1.2.0) | (planned) |
 | Dungeon Builder | 6000.3 | (later) | (later) |
 
 The gameplay package is `com.greaseblocks.gameplay` in `C:\Dev\GreaseBlocksCore`. FPS Reforge still vendors the level
 runtime, import rules and test scenes as `com.greaseblocks.kit` 0.7.0 (`Tools/greaseblocks/sync_kit.py`), but no longer
-the gameplay scripts. KitFactory's KitCore no longer has its own doors, keys, exit or actor contract. The package is at 1.1.0
-(`IGBKeyConsumer` added); Grease Blocks and FPS Reforge use it by path, so they have 1.1.0 too, with no change in
-behavior.
+the gameplay scripts. KitFactory's KitCore no longer has its own doors, keys, exit or actor contract.
+
+Package versions: 1.0.0 the move out of Grease Blocks; 1.1.0 adds `IGBKeyConsumer`; 1.2.0 fixes doors staying open after
+an actor warps out of their trigger. All three projects use the package by path, so all three have 1.2.0. How to make a
+version and how a product ships its copy: `C:\Dev\GreaseBlocksCore\RELEASING.md`. Still open: which folder every
+product ships it in (`Assets/GreaseBlocks/Gameplay` suggested).

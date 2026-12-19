@@ -43,6 +43,9 @@ Nothing about how doors, lifts and keys behave changes: this moves code and conn
    duplicates (`KitDoor`, `KitKeyring`, `KitPickup`, `KitExit`, `KitActor` and the rest) are deleted. Tests ported, the
    generator test and surface check rerun. Stop: Bill plays a Monolith level.
 4. **Release notes:** which package version each product needs, and how a product ships its copy.
+   *Written 2026-12-19: GreaseBlocksCore `RELEASING.md`, `compatibility.md`, and a line in KitFactory's `kit-release`
+   draft. Open: the folder products ship the package in. Also 1.2.0, the GBDoor warp-out fix Bill OK'd after his play
+   check (Play Mode: KitFactory 16/16, Grease Blocks 52 passing as before).*
 
 ## Not in this plan
 
