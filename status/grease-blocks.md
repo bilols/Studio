@@ -15,6 +15,6 @@ project by Bill, to come back after the merge with updates.
 Repos merged and pushed on 2026-12-05: `C:\Dev\Grease Blocks` is one repo (origin `bilols/GreaseBlocks`), both histories kept,
 nothing moved on disk.
 
-**Next:** Bill archives `GreaseBlocksDocs` on GitHub. Then add an `AGENTS.md` (what the project is, its rules, a pointer to
-Studio), and bring back the updated Production Artist's Guide and Production Art Requirements., then step 3 (its gameplay
-runtime moves to `GreaseBlocksCore`).
+**Next:** the gameplay scripts moved to `com.greaseblocks.gameplay` (GreaseBlocksCore) on 2026-12-19, tests unchanged
+(EditMode 607/620, PlayMode 52/147; the failures predate the move and mostly need the generated levels and batch
+folders rebuilt). Bill plays a level to confirm. Rebuilding the generated levels so the full suites run again is open.
