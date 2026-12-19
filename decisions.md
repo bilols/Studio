@@ -28,3 +28,10 @@ Newest first. Each with its date and reason.
 - **Collision:** derived from the render mesh, written as one `-colonly` mesh per piece (Godot reads it natively); three
   collision modes (Per Piece, Combined Static, Fully Combined Static), also at runtime.
 - **Lightmap UVs in kits now,** before baking starts.
+
+## 2026-12-19: shipping the shared gameplay package (Bill)
+
+- **Every product ships `com.greaseblocks.gameplay` unchanged in `Assets/GreaseBlocks/Gameplay`,** the newest version,
+  same GUIDs. Why: it's sure to work in itch.io packages and the Asset Store, and one fixed folder means two products in
+  a buyer's project overwrite identical files instead of conflicting. It can't easily move once a product sells.
+- **GBDoor 1.2.0:** a door forgets an actor that warps or respawns out of its trigger, and closes.

@@ -16,5 +16,5 @@ the gameplay scripts. KitFactory's KitCore no longer has its own doors, keys, ex
 
 Package versions: 1.0.0 the move out of Grease Blocks; 1.1.0 adds `IGBKeyConsumer`; 1.2.0 fixes doors staying open after
 an actor warps out of their trigger. All three projects use the package by path, so all three have 1.2.0. How to make a
-version and how a product ships its copy: `C:\Dev\GreaseBlocksCore\RELEASING.md`. Still open: which folder every
-product ships it in (`Assets/GreaseBlocks/Gameplay` suggested).
+version and how a product ships its copy: `C:\Dev\GreaseBlocksCore\RELEASING.md`. Every product ships it unchanged
+in `Assets/GreaseBlocks/Gameplay`.
