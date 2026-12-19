@@ -29,11 +29,11 @@ Nothing about how doors, lifts and keys behave changes: this moves code and conn
 ## Stages, each ending with a stop for Bill
 
 1. **Make the package, and Grease Blocks uses it.** *Done 2026-12-19 (GreaseBlocksCore `1b62f69`, Grease Blocks
-   `e72122e`); waiting on Bill's play check.* Run Grease Blocks' tests first and record the totals. Create the
+   `e72122e`); Bill's play check passed.* Run Grease Blocks' tests first and record the totals. Create the
    repo, move the scripts (moved, not copied, so nothing exists twice), point Grease Blocks at the package, rerun the
    tests: same totals. Stop: Bill opens Grease Blocks and plays a level.
-2. **FPS Reforge uses it.** *Done 2026-12-19, uncommitted for Bill (EditMode 257/257, PlayMode 308 passed and 2
-   skipped, the same before and after); waiting on Bill's commit and play check.* Its kit sync stops copying the gameplay scripts and the project uses the package instead.
+2. **FPS Reforge uses it.** *Done 2026-12-19 (EditMode 257/257, PlayMode 308 passed and 2 skipped, the same before
+   and after). A fresh `Builds/Windows_M11` was made; Bill played the Pump Station and the LAN yard with no errors.* Its kit sync stops copying the gameplay scripts and the project uses the package instead.
    Same tests before and after. FPS Reforge's own rule is that Bill commits there. Stop: Bill plays the Pump Station and
    the multiplayer yard.
 3. **KitFactory uses it.** Monolith's doors, gates, keycards and exit become Grease Blocks components, and KitCore's

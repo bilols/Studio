@@ -13,7 +13,7 @@ player prefab) is the start of the game, not the framework.
 delete their own residue, two-milestone build rule) and a one-line `CLAUDE.md` added; Bill commits those.
 
 **Core (2026-12-19):** the gameplay scripts now come from `com.greaseblocks.gameplay` (GreaseBlocksCore); the vendored
-kit is 0.7.0 without them, and `sync_kit.py` no longer copies them. Tests unchanged. Bill commits and plays.
+kit is 0.7.0 without them, and `sync_kit.py` no longer copies them. Tests unchanged; committed and pushed; a fresh M11 build played fine (Pump Station, LAN yard).
 
 **Next:** cleanup plan step 4: reference `GreaseBlocksCore` instead of vendoring the gameplay files. Decide where
 `__Game` lives.
