@@ -12,5 +12,8 @@ player prefab) is the start of the game, not the framework.
 `Linux_M9`, `Packages`), plus `Reports/`, `TestResults/` and stray logs. `AGENTS.md` updated (Studio pointer, agents
 delete their own residue, two-milestone build rule) and a one-line `CLAUDE.md` added; Bill commits those.
 
+**Core (2026-12-19):** the gameplay scripts now come from `com.greaseblocks.gameplay` (GreaseBlocksCore); the vendored
+kit is 0.7.0 without them, and `sync_kit.py` no longer copies them. Tests unchanged. Bill commits and plays.
+
 **Next:** cleanup plan step 4: reference `GreaseBlocksCore` instead of vendoring the gameplay files. Decide where
 `__Game` lives.

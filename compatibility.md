@@ -6,7 +6,7 @@ could also have from another product.
 | Product | Unity | GreaseBlocksCore gameplay | Level build core |
 |---|---|---|---|
 | Grease Blocks (classic) | 6000.3 | 1.0.0 (local path, since 2026-12-19) | (planned) |
-| FPS Reforge | 6000.3 | (planned: 1.0.0) | n/a |
+| FPS Reforge | 6000.3 | 1.0.0 (local path, since 2026-12-19) | n/a |
 | Monolith (KitFactory) | 6000.3.21f1 | (planned: 1.0.0) | (planned) |
 | Dungeon Builder | 6000.3 | (later) | (later) |
 
