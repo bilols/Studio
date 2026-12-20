@@ -69,3 +69,14 @@ No API spend. Unity and Blender time only: the rebuild maybe 10 to 20 minutes, t
 
 Have you changed any scene under `Assets/GreaseBlocks/Scenes/` by hand since Oct 22 that you want kept? If so, which
 ones? I'll leave those alone, or copy them outside the project first.
+
+## Bill's answer (2026-12-19)
+
+The old scenes are likely garbage and not worth keeping: generate new scenes and test those. Generated scenes aren't
+reused. So S2 overwrites them with no copy.
+
+## Changed (2026-12-19, Bill): test generation, don't rebuild every scene
+
+No scene rebuild. Done: the batch test makes its own folder, and the golden cases were regenerated (113 of 113 match).
+EditMode 722 of 732. Generation passes. Left: the fresh-build exterior check finds coincident faces (floors against
+walls) in all three phase 5 examples, a real defect, waiting on Bill; 7 other failures need the old scenes' data.
