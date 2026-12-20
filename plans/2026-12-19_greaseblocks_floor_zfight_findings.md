@@ -73,5 +73,10 @@ groove ends at the tile edge (that closed the slits) and adding sides all around
 from the six tiles in `GreaseBlocks.blend` and the FBX files re-exported; the groove caps stay. No new pieces, no
 generator change. Grease Blocks `7bf70b0`. EditMode 730 of 732, every coincident-face test passing.
 
-Still carrying the old tiles: FPS Reforge's vendored kit (`com.greaseblocks.kit`), and the `.glb` pieces in Grease
-Blocks Godot and FPS Reforge Godot. The new `.glb` files are in Grease Blocks' `export/gltf/pieces/`.
+Copies updated the same day:
+- FPS Reforge: only the two tech tiles are used; the two model files and their manifest counts were swapped in its kit
+  copy (it had the pre-Oct 18 tiles, so it gets the slit fix too). EditMode 257 of 257.
+- Grease Blocks Godot: the six `.glb` tiles re-pinned in both checksum manifests (Bill's commit `b5bd803`). Import
+  check 180 of 180, full kit check 5,323 of 5,323.
+- FPS Reforge Godot: re-pinned to Grease Blocks Godot `b5bd803` with a new `git archive` (made the same way as the G6
+  one, which it reproduces byte for byte) and `tools/gb_package.gd --install`. Grease Blocks checks 65 of 65.
