@@ -2,6 +2,19 @@
 
 Newest first. Each with its date and reason.
 
+## 2026-12-19: who commits (Bill)
+
+- **Agents commit their own work; Bill pushes.** Every project: the agent stages only its task's files, checks
+  `git status` and commits after each working step, with Bill's permission. Bill pushes to GitHub. Replaces the
+  rule in FPS Reforge and the Godot pair that Bill made the commits himself. Why: Bill's call; he manages the pushes.
+
+## 2026-12-19: shipping the shared gameplay package (Bill)
+
+- **Every product ships `com.greaseblocks.gameplay` unchanged in `Assets/GreaseBlocks/Gameplay`,** the newest version,
+  same GUIDs. Why: it's sure to work in itch.io packages and the Asset Store, and one fixed folder means two products in
+  a buyer's project overwrite identical files instead of conflicting. It can't easily move once a product sells.
+- **GBDoor 1.2.0:** a door forgets an actor that warps or respawns out of its trigger, and closes.
+
 ## 2026-11-16: the reorganization (Bill)
 
 1. **Grease Blocks becomes one repo.** `GreaseBlocksDocs` (Blender, docs) and `GreaseBlocks` (Unity) merge, keeping both
@@ -28,10 +41,3 @@ Newest first. Each with its date and reason.
 - **Collision:** derived from the render mesh, written as one `-colonly` mesh per piece (Godot reads it natively); three
   collision modes (Per Piece, Combined Static, Fully Combined Static), also at runtime.
 - **Lightmap UVs in kits now,** before baking starts.
-
-## 2026-12-19: shipping the shared gameplay package (Bill)
-
-- **Every product ships `com.greaseblocks.gameplay` unchanged in `Assets/GreaseBlocks/Gameplay`,** the newest version,
-  same GUIDs. Why: it's sure to work in itch.io packages and the Asset Store, and one fixed folder means two products in
-  a buyer's project overwrite identical files instead of conflicting. It can't easily move once a product sells.
-- **GBDoor 1.2.0:** a door forgets an actor that warps or respawns out of its trigger, and closes.

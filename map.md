@@ -39,4 +39,5 @@ go to `_archive` until they're mined.
 ## How work is done
 
 Bill manages each project from a chat workspace (ChatGPT for Grease Blocks, FPS Reforge and the Godot pair; Claude for
-KitFactory). The work itself is done by Claude Code agents on Bill's PC, and by Bill. Bill commits and pushes.
+KitFactory). The work itself is done by Claude Code agents on Bill's PC, and by Bill. Agents commit their own work, with
+Bill's permission; Bill pushes to GitHub.
