@@ -65,3 +65,13 @@ My suggestion is 1. It keeps the gap fix where it mattered and removes the doubl
 - I didn't render the spots in Unity to see how bad the flicker looks. A screenshot from the bottom of a terrace
   would show it, if you'd like to see it first.
 - The other old-scene failures, which per your call are throwaway.
+
+## Done (2026-12-19)
+
+Measuring further showed a smaller fix than option 1, and Bill agreed: the Oct 18 change did two things, capping the
+groove ends at the tile edge (that closed the slits) and adding sides all around (those z-fight). The sides were removed
+from the six tiles in `GreaseBlocks.blend` and the FBX files re-exported; the groove caps stay. No new pieces, no
+generator change. Grease Blocks `7bf70b0`. EditMode 730 of 732, every coincident-face test passing.
+
+Still carrying the old tiles: FPS Reforge's vendored kit (`com.greaseblocks.kit`), and the `.glb` pieces in Grease
+Blocks Godot and FPS Reforge Godot. The new `.glb` files are in Grease Blocks' `export/gltf/pieces/`.
